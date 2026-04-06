@@ -1,0 +1,39 @@
+{
+  "original_rows": 12411,
+  "analysis_rows": 12411,
+  "original_classes": 21,
+  "analysis_classes": 18,
+  "rare_classes_merged": [
+    "CIVIL CONSTRUCTIONS",
+    "AUTOMATION ENGINEERING",
+    "INDUSTRIAL CONTROL AND AUTOMATION ENGINEERING",
+    "TEXTILE ENGINEERING"
+  ],
+  "feature_count_static": 22,
+  "feature_count_academic": 5,
+  "feature_count_total": 27,
+  "outer_folds": 5,
+  "outer_random_state": 42,
+  "deep_seeds": [
+    42,
+    52,
+    62
+  ],
+  "device": "cpu",
+  "torch_version": "2.11.0+cpu",
+  "elapsed_seconds_total": 1243.5849984000088,
+  "model_order": [
+    "proposed_hybrid",
+    "wide_deep_hybrid",
+    "mlp_1dcnn_hybrid",
+    "tabtransformer_mlp_hybrid",
+    "neural_gb_hybrid_ensemble"
+  ],
+  "model_labels": {
+    "proposed_hybrid": "Proposed Hybrid",
+    "wide_deep_hybrid": "Wide & Deep Hybrid",
+    "mlp_1dcnn_hybrid": "MLP + 1D-CNN Hybrid",
+    "tabtransformer_mlp_hybrid": "TabTransformer + MLP Hybrid",
+    "neural_gb_hybrid_ensemble": "Neural + Gradient Boosting Ensemble"
+  }
+}

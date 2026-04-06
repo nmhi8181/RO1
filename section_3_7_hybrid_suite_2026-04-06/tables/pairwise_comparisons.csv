@@ -1,0 +1,8 @@
+comparison,model,reference_model,model_macro_f1_mean,reference_macro_f1_mean,mean_difference,wilcoxon_stat,p_value
+wide_deep_hybrid > proposed_hybrid,wide_deep_hybrid,proposed_hybrid,0.07198322355593816,0.059449410582292514,0.012533812973645642,15.0,0.03125
+mlp_1dcnn_hybrid > proposed_hybrid,mlp_1dcnn_hybrid,proposed_hybrid,0.06054179968272018,0.059449410582292514,0.0010923891004276584,10.0,0.3125
+tabtransformer_mlp_hybrid > proposed_hybrid,tabtransformer_mlp_hybrid,proposed_hybrid,0.054737722980860215,0.059449410582292514,-0.004711687601432301,6.0,0.6875
+neural_gb_hybrid_ensemble > proposed_hybrid,neural_gb_hybrid_ensemble,proposed_hybrid,0.08878147124185544,0.059449410582292514,0.029332060659562925,15.0,0.03125
+neural_gb_hybrid_ensemble > wide_deep_hybrid,neural_gb_hybrid_ensemble,wide_deep_hybrid,0.08878147124185544,0.07198322355593816,0.01679824768591728,15.0,0.03125
+neural_gb_hybrid_ensemble > mlp_1dcnn_hybrid,neural_gb_hybrid_ensemble,mlp_1dcnn_hybrid,0.08878147124185544,0.06054179968272018,0.02823967155913526,15.0,0.03125
+neural_gb_hybrid_ensemble > tabtransformer_mlp_hybrid,neural_gb_hybrid_ensemble,tabtransformer_mlp_hybrid,0.08878147124185544,0.054737722980860215,0.034043748260995224,15.0,0.03125
